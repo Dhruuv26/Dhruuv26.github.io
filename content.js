@@ -1,7 +1,7 @@
 // Edit all site text here.
 const C={name:"Dhruuv Nair",
 intro:"I build tools, then check whether they actually work.",
-about:"Third-year B.Tech CS (Data Science) at VIT Chennai, CGPA 8.74, graduating May 2028. I’m looking for software development internships. I also do competitive programming.",
+about:"Hi, I'm Dhruuv, a third-year CS (Data Science) student at VIT Chennai. I like building things and then finding out where they break.Oracle Autonomous AI Database Professional certified. Currently exploring projects and always open to internship opportunities where I can contribute to the team.",
 links:[["Email","mailto:nairdhruuv@gmail.com"],["GitHub","https://github.com/Dhruuv26"],["LinkedIn","https://www.linkedin.com/in/dhruuv-nair-77b9b13a9/"],["Resume (PDF)","Resume.pdf"]],
 projects:[
 {id:"sql",name:"Text-to-SQL",claim:"80.0 → 93.8%",says:"accuracy, by showing the model stored values and NULL counts",receipt:"7B model, 80 questions over 8 public CSV files, exact McNemar p = 0.0034. A small benchmark I wrote myself. Source: docs/CSV_RESULTS.md",
